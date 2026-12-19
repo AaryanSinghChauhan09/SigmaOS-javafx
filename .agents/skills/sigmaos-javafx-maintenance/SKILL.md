@@ -1,6 +1,6 @@
 ---
 name: sigmaos-javafx-maintenance
-description: Maintain SigmaOS-javafx (system): JavaFX rich client GUI framework integration for SigmaOS
+description: "Maintain SigmaOS-javafx (system): JavaFX rich client GUI framework integration for SigmaOS"
 ---
 
 # SigmaOS-javafx Maintenance & Parity Skill
